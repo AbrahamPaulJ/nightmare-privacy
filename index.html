@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacy policy: Nightmare Mobile</title>
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --card: #f5f5f9; --text: #1b1b24; --soft: #4b4b5a; --line: #d9d9e3; --accent: #2f4fc4; }
+@media (prefers-color-scheme: dark) { :root { --bg: #101018; --card: #1a1a25; --text: #ececf3; --soft: #b9b9c8; --line: #34344a; --accent: #a9b9ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-wrap: anywhere; }
+main { max-width: 1280px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 8px; }
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 1.2em; }
+li { margin-bottom: 8px; }
+section > :last-child, li:last-child { margin-bottom: 0; }
+.meta { color: var(--soft); margin-bottom: 20px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-bottom: 16px; }
+.short { border-left: 5px solid var(--accent); }
+.columns { columns: 1; column-gap: 16px; }
+.columns section { break-inside: avoid; }
+@media (min-width: 900px) { .columns { columns: 2; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy policy: Nightmare Mobile</h1>
+<p class="meta">Developer: AbrahamPaulJ. Contact: <a href="mailto:abrahampauljaison@gmail.com">abrahampauljaison@gmail.com</a>. Last updated: 21 December 2026.</p>
+
+<section class="short">
+<h2>In short</h2>
+<p>Pictures, videos and songs are made on your phone. There is no account, no advertising and no analytics. The developer receives something from you only when you send a report or write to us. Some features that you choose to use connect to other services. They are listed below.</p>
+<p>The app is for adults, 18 and over.</p>
+</section>
+
+<div class="columns">
+<section>
+<h2>What stays on your phone</h2>
+<ul>
+<li>Your prompts, lyrics, flows and settings.</li>
+<li>The pictures and videos you open, and everything you make.</li>
+<li>The models you download.</li>
+<li>The key for a Chat provider, if you enter one. It is sent only to that provider.</li>
+</ul>
+</section>
+
+<section>
+<h2>The content check</h2>
+<p>The app checks prompts, pictures and videos against its content rules. This happens on your phone. Nothing is sent anywhere to be checked.</p>
+</section>
+
+<section>
+<h2>When the app goes online</h2>
+<ul>
+<li><strong>Downloading models and add-ons.</strong> Files come from Hugging Face, or from the hf-mirror.com copy if you choose it in Settings, and a few from GitHub. These sites see your IP address and the file you ask for.</li>
+<li><strong>Searching for add-ons (LoRAs).</strong> Your search words go to Hugging Face, or to the mirror.</li>
+<li><strong>Chat, only if you set it up.</strong> See Chat.</li>
+<li><strong>Reports, only when you send one.</strong> See Reports.</li>
+</ul>
+</section>
+
+<section>
+<h2>Chat</h2>
+<p>Chat works only after you add a key for a provider you choose: OpenRouter, OpenAI, DeepSeek, xAI, Groq, or an address you enter yourself.</p>
+<p>Your messages, your own instructions, and the answers the assistant needs from the app (such as your models, your flow and its prompts) go to that provider, under its own privacy policy. If you attach a picture, a text description of it made on the phone is sent, not the picture.</p>
+<p>An address you enter yourself may use a connection that is not encrypted. That is up to the address you choose.</p>
+</section>
+
+<section>
+<h2>Reports</h2>
+<p>When you report a result, the app sends the developer the reason you pick, your note, the app version, and the result's details, such as the model and its settings. Your prompt is sent only if you switch that on. The picture, video or song is never sent.</p>
+<p>When you report a Chat reply, the text of that reply is sent. When you report a problem with the app, only the reason, your note and the app version are sent.</p>
+<p>We add no name, email address or device ID. Reports go over an encrypted connection to a Google Form that only the developer reads. If that fails, the app opens an email for you to send instead, and then we also see your email address.</p>
+<p>We use reports only to look into the problem and to improve the content checks. We delete them after 12 months.</p>
+</section>
+
+<section>
+<h2>Pictures you save or share</h2>
+<p>By default, a saved or shared PNG picture contains how it was made: the prompt, the model, the settings, the flow, your phone model and the date. Anyone who gets the file can read this. You can turn it off in Settings, under Results.</p>
+</section>
+
+<section>
+<h2>Local API</h2>
+<p>This is off by default. If you turn it on, other devices on your own network that have the token can run your flows and fetch the results from your phone. The app does not encrypt this connection.</p>
+</section>
+
+<section>
+<h2>Permissions</h2>
+<ul>
+<li><strong>Internet:</strong> the uses above.</li>
+<li><strong>Notifications, foreground service and keeping the phone awake:</strong> to finish a render or a download and to show its progress.</li>
+<li><strong>Google Play billing:</strong> not used in this version.</li>
+<li><strong>Nearby devices (Android 17 and newer):</strong> only for the Local API, or for a Chat or download address on your own network.</li>
+</ul>
+<p style="margin-top:12px">You pick pictures through Android's own picker. The app does not ask to read your photo library.</p>
+</section>
+
+<section>
+<h2>Age</h2>
+<p>The app is for adults, 18 and over. It is not meant for children, and we do not knowingly collect data from them. If you think a child has sent us a report, write to us and we will delete it.</p>
+</section>
+
+<section>
+<h2>Keeping and deleting data</h2>
+<p>Uninstalling the app deletes its private storage, models included. Pictures you saved to your gallery stay until you delete them.</p>
+<p>To have a report deleted, write to us with its date, time and reason, so that we can find it. Providers you use in Chat keep data under their own rules.</p>
+</section>
+
+<section>
+<h2>Changes and contact</h2>
+<p>We post changes on this page with a new date. Questions and requests: <a href="mailto:abrahampauljaison@gmail.com">abrahampauljaison@gmail.com</a>.</p>
+</section>
+</div>
+</main>
+</body>
+</html>
