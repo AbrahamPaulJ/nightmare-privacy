@@ -28,11 +28,11 @@ section { background: var(--card); border: 1px solid var(--line); border-radius:
 <body>
 <main>
 <h1>Privacy policy: Nightmare Mobile</h1>
-<p class="meta">Developer: AbrahamPaulJ. Contact: <a href="mailto:abrahampauljaison@gmail.com">abrahampauljaison@gmail.com</a>. Last updated: 22 December 2026.</p>
+<p class="meta">Developer: AbrahamPaulJ. Contact: <a href="mailto:abrahampauljaison@gmail.com">abrahampauljaison@gmail.com</a>. Last updated: 25 December 2026.</p>
 
 <section class="short">
 <h2>In short</h2>
-<p>Pictures, videos and songs are made on your phone. There is no account, no advertising and no analytics. The developer receives something from you only when you send a report or write to us. Some features that you choose to use connect to other services. They are listed below.</p>
+<p>Pictures, videos and songs are made on your phone. There is no account, no advertising and no tracking of how you use the app. The developer receives something from you only when you buy Nightmare Pro, send a report or write to us. Some features that you choose to use connect to other services. They are listed below.</p>
 </section>
 
 <div class="columns">
@@ -44,6 +44,7 @@ section { background: var(--card); border: 1px solid var(--line); border-radius:
 <li>The models you download.</li>
 <li>The key for a Chat provider, if you enter one. It is sent only to that provider.</li>
 </ul>
+<p style="margin-top:12px">This is so unless you use Chat, turn on the Local API or send a report, as described below.</p>
 </section>
 
 <section>
@@ -53,6 +54,7 @@ section { background: var(--card); border: 1px solid var(--line); border-radius:
 <li><strong>Searching for add-ons (LoRAs).</strong> Your search words go to Hugging Face, or to the mirror.</li>
 <li><strong>Chat, only if you set it up.</strong> See Chat.</li>
 <li><strong>Reports, only when you send one.</strong> See Reports.</li>
+<li><strong>Google Play,</strong> to buy Nightmare Pro and to check that you own it. See Purchases.</li>
 </ul>
 </section>
 
@@ -60,20 +62,27 @@ section { background: var(--card); border: 1px solid var(--line); border-radius:
 <h2>Chat</h2>
 <p>Chat works only after you add a key for a provider you choose: OpenRouter, OpenAI, DeepSeek, xAI, Groq, or an address you enter yourself.</p>
 <p>Your messages, your own instructions, and the answers the assistant needs from the app (such as your models, your flow and its prompts) go to that provider, under its own privacy policy. If you attach a picture, a text description of it made on the phone is sent, not the picture.</p>
-<p>An address you enter yourself may use a connection that is not encrypted. That is up to the address you choose.</p>
+<p>The connection to the provider is encrypted. The app refuses an unencrypted address, unless it is on your own network or your Tailscale network, which encrypts the connection itself.</p>
 </section>
 
 <section>
 <h2>Reports</h2>
-<p>When you report a result, the app sends the developer the reason you pick, your note, the app version, and the result's details, such as the model and its settings. Your prompt is sent only if you switch that on. The picture, video or song is never sent.</p>
-<p>When you report a Chat reply, the text of that reply is sent. When you report a problem with the app, only the reason, your note and the app version are sent.</p>
+<p>When you report a result, the app sends the developer the reason you pick, your note, the app version, whether you have Nightmare Pro (free, subscribed or lifetime), and the result's details, such as the model and its settings. Your prompt is sent only if you switch that on. The picture, video or song is never sent.</p>
+<p>When you report a reply in Chat, or an answer from Describe or Enhance, its text is sent too. When you report a problem with the app, only the reason, your note, the app version and whether you have Nightmare Pro are sent.</p>
 <p>We add no name, email address or device ID. Reports go over an encrypted connection to a Google Form that only the developer reads. If that fails, the app opens an email for you to send instead, and then we also see your email address.</p>
 <p>We use reports only to look into the problem and to improve the app. We delete them after 12 months.</p>
 </section>
 
 <section>
+<h2>Purchases</h2>
+<p>Nightmare Pro is bought through Google Play. Google handles the payment under its own privacy policy, and we never see your card. Google Play gives us the details of each order, such as the product, price, date, country and order number, so that we can help with refunds.</p>
+<p>The app asks Google Play whether Pro was bought and keeps the answer on your phone, so Pro works offline. A report that you send says whether Pro is free, subscribed or lifetime. The part of the app that Google provides for payments may also send Google technical information about how it is working.</p>
+</section>
+
+<section>
 <h2>Pictures you save or share</h2>
 <p>By default, a saved or shared PNG picture contains how it was made: the prompt, the model, the settings, the flow, your phone model and the date. Anyone who gets the file can read this. You can turn it off in Settings, under Results.</p>
+<p>Every picture, video and song that the app generated also carries an invisible tag that says it was made with AI, when you save it, share it or fetch it through the Local API. Your own photos and videos do not get it. The tag says nothing about you or your phone.</p>
 </section>
 
 <section>
@@ -85,8 +94,10 @@ section { background: var(--card); border: 1px solid var(--line); border-radius:
 <h2>Permissions</h2>
 <ul>
 <li><strong>Internet:</strong> the uses above.</li>
-<li><strong>Notifications, foreground service and keeping the phone awake:</strong> to finish a render or a download and to show its progress.</li>
-<li><strong>Google Play billing:</strong> not used in this version.</li>
+<li><strong>Notifications, foreground service and keeping the phone awake:</strong> to finish a render or a download and to show its progress, and to keep the Local API listening while you have it on.</li>
+<li><strong>Google Play billing:</strong> to buy Nightmare Pro and to check that you own it.</li>
+<li><strong>Network state:</strong> to see whether the phone is online when the app checks Nightmare Pro, and whether it is on mobile data, where the Local API refuses connections.</li>
+<li><strong>Start after a restart:</strong> only to finish a purchase that was still open.</li>
 <li><strong>Nearby devices (Android 17 and newer):</strong> only for the Local API, or for a Chat or download address on your own network.</li>
 </ul>
 <p style="margin-top:12px">You pick pictures through Android's own picker. The app does not ask to read your photo library.</p>
